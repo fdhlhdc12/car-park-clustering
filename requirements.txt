@@ -1,5 +1,8 @@
+streamlit
 pandas
 numpy
-dtw-python
+plotly
 scikit-learn
-matplotlib
+tslearn
+hdbscan
+tqdm
